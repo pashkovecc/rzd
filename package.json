@@ -1,0 +1,11 @@
+{
+  "name": "rzd-089a-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Где сейчас поезд 089А Санкт-Петербург — Волгоград",
+  "scripts": {
+    "start": "node serve.mjs",
+    "test": "node --test"
+  }
+}
